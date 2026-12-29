@@ -1,0 +1,5 @@
+# Keep internal CRM, sales scripts, and templates private on local PC only
+crm/
+playbooks/
+scripts/
+templates/
